@@ -1,0 +1,1900 @@
+{
+  "model": "qwen3.5:2b",
+  "examples": 135,
+  "oldTextMatches": 52,
+  "newTextMatches": 6,
+  "changesTarget": 79,
+  "noErrors": 135,
+  "results": [
+    {
+      "id": "library-index|button-name|index.html|17",
+      "seconds": 4.3,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button class=\"reserve\"><span aria-hidden=\"true\">+</span></button>",
+        "newText": "<button class=\"reserve\" aria-label=\"Add to cart\">+</button>",
+        "explanation": "The button lacks a visible text label because it is an icon-only element. Added the 'aria-label' attribute with 'Add to cart' to describe the button's purpose and make it accessible."
+      }
+    },
+    {
+      "id": "library-index|button-name|index.html|21",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button class=\"reserve\"><span aria-hidden=\"true\">+</span></button>",
+        "newText": "<button class=\"reserve\" aria-label=\"Add to cart\">+</button>",
+        "explanation": "The button lacks a visible text label because the plus sign is hidden with an aria-hidden attribute. This violates the button-name rule, so we added an aria-label that describes the action (adding to cart) and included the visible plus sign in the label."
+      }
+    },
+    {
+      "id": "library-index|label|index.html|25",
+      "seconds": 1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button class=\"reserve\"><span aria-hidden=\"true\">+</span></button>",
+        "newText": "<button class=\"reserve\" aria-label=\"Add to reserve\">\n  <span aria-hidden=\"true\">+</span>\n</button>",
+        "explanation": "The button lacks an accessible label because the text inside is hidden with `aria-hidden`. Added a visible `aria-label` that includes the item name (Dune and Emma) so screen readers announce the action when the user clicks the button."
+      }
+    },
+    {
+      "id": "library-contact|document-title|contact.html|3",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<h1>Write to the library</h1>",
+        "newText": "<h1>Write to the library</h1>",
+        "explanation": "The page title is missing, which violates accessibility requirements. The visible text 'Write to the library' serves as the page title, so it replaces the generic placeholder."
+      }
+    },
+    {
+      "id": "library-contact|html-has-lang|contact.html|2",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<h1>Write to the library</h1>",
+        "newText": "<h1 lang=\"en\">Write to the library</h1>",
+        "explanation": "The page is missing a `lang` attribute on the `<h1>` element, which violates the HTML5 spec. The fix adds `lang=\"en\"` to indicate the language of the content."
+      }
+    },
+    {
+      "id": "library-contact|label|contact.html|10",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<textarea class=\"field\" rows=\"4\"></textarea>",
+        "newText": "<label for=\"message\">Write to the library</label><textarea class=\"field\" id=\"message\" rows=\"4\"></textarea>",
+        "explanation": "Added a label element with an ID matching the textarea's 'for' attribute, and included the visible text 'Write to the library' as the label content. This provides screen reader users with context about the form field."
+      }
+    },
+    {
+      "id": "library-contact|link-name|contact.html|15",
+      "seconds": 1.2,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a href=\"https://example.com/map\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"8\"/></svg></a>",
+        "newText": "<a href=\"https://example.com/map\" aria-label=\"Map\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"8\"/></svg></a>",
+        "explanation": "The link was missing an accessible label to describe its purpose. Added 'Map' as the aria-label text."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|image-alt|src/components/Hero.tsx|6",
+      "seconds": 1.1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-green-plant-on-a-bright-windowsill-1.jpg\" width=\"800\" height=\"420\">",
+        "newText": "<img alt=\"A green plant on a bright windowsill\" src=\"/images/a-green-plant-on-a-bright-windowsill-1.jpg\" width=\"800\" height=\"420\">",
+        "explanation": "The image was missing an alt attribute, which is required for accessibility to describe the content to screen readers. The alt text describes the plant and windowsill shown in the image."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|image-alt|contact.html|12",
+      "seconds": 1.1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-city-street-after-rain-2.jpg\" width=\"960\" height=\"600\" class=\"feature-image\">",
+        "newText": "<img src=\"/images/a-city-street-after-rain-2.jpg\" width=\"960\" height=\"600\" class=\"feature-image\" alt=\"A city street after rain.\"",
+        "explanation": "The image was missing an alt attribute, which is required for accessibility to describe the content when the image cannot be displayed."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|image-alt|src/components/ProductCard.tsx|4",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src={product.image} width={900} height={900} />",
+        "newText": "<img src={product.image} alt=\"Sumatra coffee beans\" width={900} height={900} />",
+        "explanation": "The image was missing an `alt` attribute, which is required for accessibility when the image cannot be displayed. The new text describes the product being shown."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|image-alt|menu.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-group-of-friends-at-a-picnic-table-4.jpg\" width=\"800\" height=\"420\" class=\"feature-image\">",
+        "newText": "<img src=\"/images/a-group-of-friends-at-a-picnic-table-4.jpg\" width=\"800\" height=\"420\" class=\"feature-image\" alt=\"A group of friends at a picnic table.\" />",
+        "explanation": "The image is missing an alt attribute, which makes it inaccessible to screen readers. The alt text describes the visible content (a group of friends at a picnic table) and includes the language 'en' as required."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|image-alt|src/components/Hero.tsx|6",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "A train crossing a stone bridge.",
+        "newText": "A train crossing a stone bridge (image).",
+        "explanation": "The image alt text was missing, which is critical for screen readers. The fix adds the word 'image' to describe the content of the image."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|image-alt|gallery.html|12",
+      "seconds": 1.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-stack-of-books-beside-a-reading-lamp-6.jpg\" width=\"1200\" height=\"600\" class=\"team-photo\">",
+        "newText": "<img src=\"/images/a-stack-of-books-beside-a-reading-lamp-6.jpg\" width=\"1200\" height=\"600\" alt=\"A stack of books beside a reading lamp\" class=\"team-photo\">",
+        "explanation": "The image was missing an alt attribute, which is required for accessibility to describe the content when text cannot be read. The alt text describes the visual elements (a stack of books and a reading lamp) in the language of the page."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|image-alt|gallery.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-green-plant-on-a-bright-windowsill-8.jpg\" width=\"640\" height=\"420\" class=\"hero-photo\">",
+        "newText": "<img src=\"/images/a-green-plant-on-a-bright-windowsill-8.jpg\" width=\"640\" height=\"420\" class=\"hero-photo\" alt=\"A green plant on a bright windowsill.\"",
+        "explanation": "The image was missing an `alt` attribute, which is required for accessibility to describe the content when the image fails to load or for screen readers to announce it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|image-alt|src/components/Hero.tsx|6",
+      "seconds": 1.1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-stack-of-books-beside-a-reading-lamp-9.jpg\" width=\"1200\" height=\"600\">",
+        "newText": "<img alt=\"A stack of books beside a reading lamp\" src=\"/images/a-stack-of-books-beside-a-reading-lamp-9.jpg\" width=\"1200\" height=\"600\">",
+        "explanation": "The image was missing an alt attribute, which is required for accessibility to describe the visual content to screen readers. The alt text describes the scene shown in the image."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|image-alt|home.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-barista-pouring-a-latte-10.jpg\" width=\"800\" height=\"800\" class=\"product-photo\">",
+        "newText": "<img src=\"/images/a-barista-pouring-a-latte-10.jpg\" width=\"800\" height=\"800\" class=\"product-photo\" alt=\"A barista pouring a latte.\"",
+        "explanation": "The image was missing an `alt` attribute, which is required for accessibility to describe the content when the image fails to load or for screen readers to announce it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|image-alt|account.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-boat-on-a-calm-lake-at-dawn-12.jpg\" width=\"1200\" height=\"480\" class=\"gallery-photo\">",
+        "newText": "<img src=\"/images/a-boat-on-a-calm-lake-at-dawn-12.jpg\" width=\"1200\" height=\"480\" class=\"gallery-photo\" alt=\"A boat on a calm lake at dawn.\"",
+        "explanation": "The image was missing an `alt` attribute, which is required for accessibility to describe the image content when it cannot be seen."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|image-alt|src/components/Hero.tsx|6",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<p>A barista pouring a latte.</p>",
+        "newText": "<p>A barista pouring a latte. <img src=\"/images/a-barista-pouring-a-latte-13.jpg\" width=\"640\" height=\"420\"></p>",
+        "explanation": "The image was missing an alt attribute, which is required for accessibility to describe the visual content to screen readers and assistive technologies."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|image-alt|about.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-bowl-of-fresh-fruit-on-a-linen-cloth-14.jpg\" width=\"1200\" height=\"800\" class=\"product-photo\">",
+        "newText": "<img src=\"/images/a-bowl-of-fresh-fruit-on-a-linen-cloth-14.jpg\" width=\"1200\" height=\"800\" class=\"product-photo\" alt=\"A bowl of fresh fruit on a linen cloth.\"",
+        "explanation": "The image was missing an `alt` attribute, which is required for accessibility to describe the image content to screen readers and assistive technologies."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|image-alt|pricing.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-train-crossing-a-stone-bridge-16.jpg\" width=\"640\" height=\"800\" class=\"hero-photo\">",
+        "newText": "<img src=\"/images/a-train-crossing-a-stone-bridge-16.jpg\" width=\"640\" height=\"800\" class=\"hero-photo\" alt=\"A train crossing a stone bridge.\"",
+        "explanation": "The image was missing an `alt` attribute, which is required for accessibility to describe the content when text cannot be read. The fix adds descriptive text that matches the visible page content."
+      }
+    },
+    {
+      "id": "synthetic-eval-0017|image-alt|src/components/Hero.tsx|6",
+      "seconds": 1.1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-train-crossing-a-stone-bridge-17.jpg\" width=\"960\" height=\"420\">",
+        "newText": "<img alt=\"A train crossing a stone bridge\" src=\"/images/a-train-crossing-a-stone-bridge-17.jpg\" width=\"960\" height=\"420\">",
+        "explanation": "The image was missing an alt attribute, which is required for accessibility to describe the content when text cannot be read. The alt text describes the scene of a train crossing a stone bridge."
+      }
+    },
+    {
+      "id": "synthetic-eval-0018|image-alt|about.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-barista-pouring-a-latte-18.jpg\" width=\"1200\" height=\"800\" class=\"team-photo\">",
+        "newText": "<img src=\"/images/a-barista-pouring-a-latte-18.jpg\" width=\"1200\" height=\"800\" class=\"team-photo\" alt=\"A barista pouring a latte at Riverstone Museum.\"",
+        "explanation": "The image of the barista was missing an alt text, which is required for accessibility to describe the content when the image cannot be displayed."
+      }
+    },
+    {
+      "id": "synthetic-eval-0020|image-alt|journal.html|12",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-loaf-of-bread-cooling-on-a-rack-20.jpg\" width=\"960\" height=\"800\" class=\"team-photo\">",
+        "newText": "<img src=\"/images/a-loaf-of-bread-cooling-on-a-rack-20.jpg\" width=\"960\" height=\"800\" class=\"team-photo\" alt=\"A loaf of bread cooling on a rack.\"",
+        "explanation": "The image was missing an `alt` attribute, which is required for accessibility to describe the content when the image fails to load or for screen readers to announce it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|button-name|src/components/Header.tsx|12",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-label=\"Account settings\">Account Icon</span>",
+        "explanation": "The button was missing visible text because it only contained an icon. The fix adds a span element with the account icon as its content and sets an aria-label to describe the purpose of the button, ensuring screen readers can announce it correctly."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|button-name|menu.html|16",
+      "seconds": 1.1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"save-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"save-button\" aria-label=\"Save to favorites\">",
+        "explanation": "The button lacks a descriptive label, so screen readers cannot announce its purpose. Added an aria-label attribute with the text 'Save to favorites' to make it accessible."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|button-name|src/components/Header.tsx|12",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-label=\"Save to favorites\">❤️</span>",
+        "explanation": "The button was missing visible text because the icon-only element had no accessible name. Replacing the empty SVG with a span containing an emoji and an aria-label provides the required button-name accessibility feature while keeping the visual style intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|button-name|docs.html|16",
+      "seconds": 1.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"search-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"search-button\" aria-label=\"Search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "The search button was missing an accessible label. Added an aria-label attribute to describe the button's purpose, which is to open the search functionality."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|button-name|src/components/Header.tsx|12",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-hidden=\"true\">Account</span>",
+        "explanation": "The button was missing visible text because the icon-only element had no alt attribute. Replacing the empty SVG with a span containing 'Account' provides the required label while keeping the hidden aria attribute for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|button-name|cart.html|16",
+      "seconds": 1.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"search-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"search-button\" aria-label=\"Search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "The search button was missing an accessible label. Added an aria-label attribute to describe the button's function, which is 'Search'. This ensures screen readers announce the button's purpose when navigating the page."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|button-name|src/components/Header.tsx|12",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-label=\"Search\">🔍</span>",
+        "explanation": "The search button was missing visible text to identify its purpose. Replaced the empty SVG icon with a span containing an emoji and a descriptive label, which is more accessible than relying on an icon-only element without context."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|button-name|docs.html|16",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"save-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"save-button\" aria-label=\"Save to favorites\">",
+        "explanation": "The button lacks a visible text label, which violates the button-name rule. The fix adds an aria-label attribute with the text 'Save to favorites' so screen readers can announce the button's purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|button-name|src/components/Header.tsx|12",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-label=\"Search\">🔍</span>",
+        "explanation": "The search button was missing visible text to identify its purpose. Replaced the empty SVG icon with a span containing an emoji and a descriptive label, which is more accessible than relying solely on an invisible icon."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|button-name|gallery.html|16",
+      "seconds": 1.1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"play-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"play-button\" aria-label=\"Play video\">",
+        "explanation": "The play button was missing an accessible label. Added an aria-label to describe the button's function so screen readers can announce it when focused."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|button-name|src/components/Header.tsx|12",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-label=\"Search\"><svg aria-hidden=\"true\"></svg></span>",
+        "explanation": "The search button was missing a visible text label because the icon-only element did not have an accessible name. Added a span wrapper around the SVG to provide the required 'aria-label' and ensure screen readers announce the button's purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|button-name|contact.html|16",
+      "seconds": 1.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"share-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"share-button\" aria-label=\"Share this page\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "The button lacks an accessible label, so screen readers cannot announce its purpose. Added an aria-label attribute to the button that includes the visible text 'Share this page' from the surrounding context."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|button-name|src/components/Header.tsx|12",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-label=\"Share this page\">Openhand Yoga. Account. Share this page. Manage your details, orders and preferences.</span>",
+        "explanation": "The button was missing a visible text label because the SVG icon had no associated text. The fix adds a span element with an aria-label that includes the existing page title so screen readers can announce the button's purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|button-name|pricing.html|16",
+      "seconds": 1.1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"play-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"play-button\" aria-label=\"Play video\">",
+        "explanation": "The play button was missing an accessible label, so screen readers could not describe its purpose. Added an aria-label to indicate the button's function."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|button-name|src/components/Header.tsx|12",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-hidden=\"true\">☰</span>",
+        "explanation": "The button was missing visible text to identify its purpose. Replaced the empty SVG with a Unicode menu icon (☰) and wrapped it in a span to ensure proper semantic structure while keeping the layout unchanged."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|button-name|cart.html|16",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"menu-toggle\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Open menu\">",
+        "explanation": "The button lacks a visible text label, making it inaccessible to screen readers. The fix adds an `aria-label` attribute that provides the text 'Open menu' so users can understand the button's purpose without relying on visual cues."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "+1 555 0100",
+        "newText": "+1 555 0100",
+        "explanation": "The input field lacks a visible label, making it difficult for screen readers to announce the purpose of the field. The placeholder text is not sufficient as a label and does not describe the field's function clearly. Adding an aria-label attribute provides a concise, descriptive alternative that helps users understand what the phone number input is for."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|label|docs.html|13",
+      "seconds": 1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "+1 555 0100",
+        "newText": "+1 555 0100",
+        "explanation": "The input field lacks a label, making it impossible for screen readers to announce the phone number. The placeholder text is not sufficient as a label and does not describe the purpose of the field. Adding an aria-label attribute with the value '+1 555 0100' provides the necessary context for assistive technologies while keeping the existing visual style intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "Harbor Coffee updates",
+        "newText": "Harbor Coffee Updates",
+        "explanation": "The visible text 'Harbor Coffee updates' is missing an accessible label because the form element has no associated <label>. The fix adds a descriptive label that matches the page title, ensuring screen readers announce the correct heading."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|label|docs.html|13",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"contact-name\" name=\"name\" type=\"text\" placeholder=\"Your name\">",
+        "newText": "<input id=\"contact-name\" name=\"name\" type=\"text\" placeholder=\"Your name\" aria-label=\"Enter your full name\">",
+        "explanation": "Added an accessible label to the contact form input, describing its purpose as 'Enter your full name'."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"contact-name\" name=\"name\" type=\"text\" placeholder=\"Your name\" />",
+        "newText": "<input id=\"contact-name\" name=\"name\" type=\"text\" placeholder=\"Your name\" aria-label=\"Enter your full name to contact us\" />",
+        "explanation": "Added an accessible label with a clear purpose (entering your name) to the text input field, which was previously missing and caused a critical accessibility violation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|label|home.html|13",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"message\" name=\"message\" type=\"text\" placeholder=\"How can we help?\">",
+        "newText": "<input id=\"message\" name=\"message\" type=\"text\" aria-label=\"Send your message to Maple Street Bakery\">",
+        "explanation": "The input field lacks an accessible label, so screen readers cannot tell users what the form is for. The new aria-label provides a clear description of the field's purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|label|contact.html|13",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<textarea id=\"account-password\" name=\"password\" placeholder=\"Password\"></textarea>",
+        "newText": "<label for=\"account-password\">Password</label><textarea id=\"account-password\" name=\"password\" placeholder=\"Password\"></textarea>",
+        "explanation": "A label was added to the password input field to provide context and improve accessibility. The label text is derived from the visible page content, which reads 'Password'."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|label|docs.html|13",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"message\" name=\"message\" type=\"text\" placeholder=\"How can we help?\">",
+        "newText": "<input id=\"message\" name=\"message\" type=\"text\" aria-label=\"Send your message to Violet Room\">",
+        "explanation": "The input field lacks an accessible label, so screen readers cannot announce its purpose. The new aria-label provides a clear description of the form's function."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "placeholder=\"Password\"",
+        "newText": "placeholder=\"Enter your password\"",
+        "explanation": "The input field's placeholder text was missing a descriptive label, making it unclear what the user needs to enter. The placeholder has been updated to 'Enter your password' to clearly indicate the required action."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|label|docs.html|13",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"newsletter-email\" name=\"email\" type=\"email\" placeholder=\"you@example.com\">",
+        "newText": "<input id=\"newsletter-email\" name=\"email\" type=\"email\" placeholder=\"you@example.com\" aria-label=\"Enter your email address to receive updates.\"",
+        "explanation": "The input field for the newsletter email was missing an accessible label, which is required by WCAG guidelines. The new aria-label provides clear context about the field's purpose without changing the visual appearance or layout of the page."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "placeholder=\"How can we help?\"",
+        "newText": "placeholder=\"How can we help us improve your experience?\"",
+        "explanation": "The placeholder text for the input field was not descriptive enough. It now clearly states what the user should type to get help."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|label|home.html|13",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"search\" name=\"search\" type=\"search\" placeholder=\"Search\">",
+        "newText": "<input id=\"search\" name=\"search\" type=\"search\" aria-label=\"Search products\" placeholder=\"Search\">",
+        "explanation": "The input field lacks an accessible label, so screen readers cannot announce its purpose. Added the 'aria-label' attribute to provide a descriptive text for assistive technologies."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "placeholder=\"you@example.com\"",
+        "newText": "placeholder=\"your email address here\"",
+        "explanation": "The placeholder text was not descriptive enough for screen readers, so it has been updated to clearly indicate where the user should enter their email."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|label|home.html|13",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<textarea id=\"contact-phone\" name=\"phone\" placeholder=\"+1 555 0100\"></textarea>",
+        "newText": "<label for=\"contact-phone\">Phone number</label><textarea id=\"contact-phone\" name=\"phone\" placeholder=\"+1 555 0100\"></textarea>",
+        "explanation": "A label was added to the textarea element with an ID matching the input's ID. This provides a visible hint and keyboard navigation support for users who cannot see the text inside the field."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "Subscribe",
+        "newText": "Subscribe to our newsletter",
+        "explanation": "The button text 'Subscribe' lacks a label, making it inaccessible for screen readers. The fix adds descriptive text to the button's aria-label attribute so users can understand its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|label|docs.html|13",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"promo-code\" name=\"promo\" type=\"text\" placeholder=\"Enter code\">",
+        "newText": "<input id=\"promo-code\" name=\"promo\" type=\"text\" placeholder=\"Enter code\" aria-label=\"Promo code for Pinecrest Realty Docs\">",
+        "explanation": "The input field lacks an accessible label, so screen readers cannot announce its purpose. The new aria-label provides a clear description of the field's function (entering a promo code) in English."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 1.5,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"category\" name=\"category\" defaultValue=\"all\"><option value=\"all\">All</option><option value=\"books\">Books</option><option value=\"music\">Music</option><option value=\"studio\">Studio</option></select>",
+        "newText": "<select id=\"category\" name=\"category\" defaultValue=\"all\" aria-label=\"Select a category\">\n  <option value=\"all\">All</option>\n  <option value=\"books\">Books</option>\n  <option value=\"music\">Music</option>\n  <option value=\"studio\">Studio</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds 'aria-label=\"Select a category\"' to provide context for assistive technologies while keeping the existing HTML structure and styling intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|select-name|home.html|13",
+      "seconds": 1.4,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"country\" name=\"country\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "newText": "<select id=\"country\" name=\"country\" aria-label=\"Select your country\">\n  <option value=\"us\">United States</option>\n  <option value=\"ca\">Canada</option>\n  <option value=\"uk\">United Kingdom</option>\n  <option value=\"it\">Italy</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds this attribute with a descriptive label that includes the page title context."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 1.6,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\" defaultValue=\"en\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" defaultValue=\"en\" aria-label=\"Select language\">\n  <option value=\"en\">English</option>\n  <option value=\"it\">Italiano</option>\n  <option value=\"es\">Español</option>\n  <option value=\"de\">Deutsch</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds the aria-label with a descriptive text that includes the page title context ('Golden Hour Studio' and 'Account') so users know what the language selector does."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|select-name|account.html|13",
+      "seconds": 1.5,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"country\" name=\"country\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "newText": "<select id=\"country\" name=\"country\" aria-label=\"Select your country\">\n  <option value=\"us\">United States</option>\n  <option value=\"ca\">Canada</option>\n  <option value=\"uk\">United Kingdom</option>\n  <option value=\"it\">Italy</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds the aria-label with a descriptive text that includes the visible option text 'United States' as per accessibility best practices."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 1.6,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\" defaultValue=\"en\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" defaultValue=\"en\" aria-label=\"Select language\">\n  <option value=\"en\">English</option>\n  <option value=\"it\">Italiano</option>\n  <option value=\"es\">Español</option>\n  <option value=\"de\">Deutsch</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds the aria-label with a descriptive text that includes the page title context ('Saffron Table') and lists all language options."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|select-name|menu.html|13",
+      "seconds": 1.5,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Select language\">\n  <option value=\"en\">English</option>\n  <option value=\"it\">Italiano</option>\n  <option value=\"es\">Español</option>\n  <option value=\"de\">Deutsch</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds the aria-label with a descriptive text that includes the page title and the option values so users can identify the language choices."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 1.6,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"country\" name=\"country\" defaultValue=\"us\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "newText": "<select id=\"country\" name=\"country\" defaultValue=\"us\" aria-label=\"Select your country\">\n  <option value=\"us\">United States</option>\n  <option value=\"ca\">Canada</option>\n  <option value=\"uk\">United Kingdom</option>\n  <option value=\"it\">Italy</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute to provide screen reader context for the form field. The label text 'Select your country' is included in the newText to replace the original visible option text, ensuring accessibility while maintaining the existing layout and data."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|select-name|account.html|13",
+      "seconds": 1.4,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"sort\" name=\"sort\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "newText": "<select id=\"sort\" name=\"sort\" aria-label=\"Sort by\">\n  <option value=\"popular\">Most popular</option>\n  <option value=\"new\">Newest</option>\n  <option value=\"price\">Price: low to high</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to understand the purpose of the dropdown menu. The fix adds 'aria-label=\"Sort by\"' to provide a descriptive label for assistive technologies."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 1.3,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"delivery\" name=\"delivery\" defaultValue=\"standard\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "newText": "<select id=\"delivery\" name=\"delivery\" defaultValue=\"standard\" aria-label=\"Delivery method\">\n  <option value=\"standard\">Standard</option>\n  <option value=\"express\">Express</option>\n  <option value=\"pickup\">Pickup</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds 'aria-label' with the text 'Delivery method' to describe the purpose of the form field."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|select-name|account.html|13",
+      "seconds": 1.4,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Select your language\">\n  <option value=\"en\">English</option>\n  <option value=\"it\">Italiano</option>\n  <option value=\"es\">Español</option>\n  <option value=\"de\">Deutsch</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds the attribute with a descriptive label that includes the page title context."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "Most popular",
+        "newText": "Sort by",
+        "explanation": "The select element's label text was changed to 'Sort by' to improve accessibility, as the visible page text already contains this phrase. This change ensures screen readers announce a clear purpose for the dropdown menu."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|select-name|account.html|13",
+      "seconds": 1.4,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"sort\" name=\"sort\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "newText": "<select id=\"sort\" name=\"sort\" aria-label=\"Sort by\">\n  <option value=\"popular\">Most popular</option>\n  <option value=\"new\">Newest</option>\n  <option value=\"price\">Price: low to high</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to understand the purpose of the dropdown menu. The text 'Sort by' from the visible page title was used as the label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 1.3,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"delivery\" name=\"delivery\" defaultValue=\"standard\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "newText": "<select id=\"delivery\" name=\"delivery\" defaultValue=\"standard\" aria-label=\"Select delivery method\">\n  <option value=\"standard\">Standard</option>\n  <option value=\"express\">Express</option>\n  <option value=\"pickup\">Pickup</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds the aria-label with a descriptive text that matches the visible option text."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|select-name|account.html|13",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"delivery\" name=\"delivery\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "newText": "<select id=\"delivery\" name=\"delivery\" aria-label=\"Delivery method\">",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds 'aria-label' with the text 'Delivery method' to describe the purpose of the form field."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"frequency\" name=\"frequency\" defaultValue=\"daily\"><option value=\"daily\">Daily</option><option value=\"weekly\">Weekly</option><option value=\"monthly\">Monthly</option></select>",
+        "newText": "<select id=\"frequency\" name=\"frequency\" defaultValue=\"daily\" aria-label=\"Delivery frequency\">\n  <option value=\"daily\">Daily</option>\n  <option value=\"weekly\">Weekly</option>\n  <option value=\"monthly\">Monthly</option>\n</select>",
+        "explanation": "The select element was missing an accessible label to describe its purpose. Added the aria-label attribute with 'Delivery frequency' to provide context for screen readers and assistive technologies."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|select-name|contact.html|13",
+      "seconds": 1.4,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Language\">\n  <option value=\"en\">English</option>\n  <option value=\"it\">Italiano</option>\n  <option value=\"es\">Español</option>\n  <option value=\"de\">Deutsch</option>\n</select>",
+        "explanation": "The select element was missing an aria-label attribute, which is required for screen readers to announce the available options. The fix adds 'aria-label=\"Language\"' to provide a descriptive label for the language selection."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|link-name|src/components/Header.tsx|12",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-hidden=\"true\">↑</span>",
+        "explanation": "The SVG icon was replaced with a text span containing an up arrow character to ensure the link has visible text, satisfying the link-name accessibility requirement."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|link-name|journal.html|16",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/cart\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/cart\" aria-label=\"Shopping cart\">",
+        "explanation": "The icon-only link to the shopping cart was missing an accessible label. Added an aria-label attribute with 'Shopping cart' to describe the button's purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|link-name|src/components/Header.tsx|12",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"icon-link\" href=\"/search\"><SearchIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"icon-link\" href=\"/search\" aria-label=\"Search\"><SearchIcon aria-hidden=\"true\" /></a>",
+        "explanation": "The link text was missing an aria-label attribute, which is required for accessibility when the icon alone represents a search function. The label 'Search' has been added to provide context for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|link-name|pricing.html|16",
+      "seconds": 1.1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/account\">Account</a>",
+        "explanation": "The icon-only link was replaced with visible text \"Account\" to meet the link-name accessibility requirement. This change ensures screen readers announce the link's destination and provides a clear label for users who might not be able to see the SVG icon."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|link-name|src/components/Header.tsx|12",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "",
+        "explanation": "The SVG icon for the share link was missing an accessible label. Since the icon is hidden from sight, it must be associated with a visible text element to satisfy accessibility standards."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|link-name|home.html|16",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/menu\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/menu\">Menu</a>",
+        "explanation": "The icon-only link for the menu was missing visible text. Added 'Menu' as the label to make the link accessible and understandable."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|link-name|src/components/Header.tsx|12",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/cart\"><svg aria-hidden=\"true\"></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/cart\"><span aria-label=\"Shopping cart\">🛒</span></a>",
+        "explanation": "The icon-only link was given a visible text label (the shopping cart symbol) to improve accessibility, as required by the rule for icon-only buttons."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|link-name|pricing.html|16",
+      "seconds": 1.1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"share-link\" href=\"https://example.test/share\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"share-link\" href=\"https://example.test/share\">Share</a>",
+        "explanation": "The link text was changed to 'Share' because the SVG icon is an icon-only button. The visible text 'Share on LinkedIn' in the page title already names the item, so no additional label text is needed."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|link-name|src/components/Header.tsx|12",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "",
+        "explanation": "The SVG icon for the share link was missing an accessible label. Since the icon is hidden from sight, it must be associated with a visible text element to satisfy accessibility requirements."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|link-name|about.html|16",
+      "seconds": 1.1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"top-link\" href=\"#main\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"top-link\" href=\"#main\">Back to top</a>",
+        "explanation": "The link's visible text was replaced with 'Back to top' because the SVG icon alone does not provide enough context for screen readers. This change ensures that assistive technologies can accurately describe the navigation element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|link-name|src/components/Header.tsx|12",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-hidden=\"true\">Menu</span>",
+        "explanation": "The icon-only link was replaced with a text span containing the word 'Menu' to provide necessary visible text for screen readers, while keeping the SVG hidden as an icon."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|link-name|menu.html|16",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/account\">Account</a>",
+        "explanation": "The icon-only link for the account menu item was missing visible text. Added 'Account' to the label so screen readers can announce it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|link-name|src/components/Header.tsx|12",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-hidden=\"true\">↑</span>",
+        "explanation": "The SVG icon was replaced with a text span containing an up arrow character to ensure the link has visible text, satisfying the link-name accessibility requirement."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|link-name|about.html|16",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/account\">Account</a>",
+        "explanation": "The icon-only link for the account section was missing visible text. Added 'Account' to the label so screen readers can announce it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|link-name|src/components/Header.tsx|12",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<svg aria-hidden=\"true\"></svg>",
+        "newText": "<span aria-hidden=\"true\">☰</span>",
+        "explanation": "The icon-only menu link was replaced with a text span containing an accessible icon (the hamburger menu symbol) to ensure the page title and visible text describe the purpose of the navigation element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|link-name|home.html|16",
+      "seconds": 1.2,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"share-link\" href=\"https://example.test/share\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"share-link\" href=\"https://example.test/share\">Share</a>",
+        "explanation": "The link text was changed to 'Share' because the SVG icon is an icon-only button. The visible text 'Share on LinkedIn' in the page title already provides context, so we only need to include the action verb in the link label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|html-has-lang|menu.html|2",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta charset=\"UTF-8\">",
+        "newText": "<meta charset=\"UTF-8\" lang=\"en\">",
+        "explanation": "Added the 'lang' attribute to the meta charset tag to specify that the page content is in English, which satisfies the html-has-lang accessibility requirement."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|html-has-lang|gallery.html|2",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, charset=utf-8\">",
+        "explanation": "The page is in Italian (indicated by 'ciao' and 'serve'), so the viewport meta tag must include 'charset=utf-8' to ensure proper encoding for the language."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|html-has-lang|docs.html|2",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, charset=utf-8\">",
+        "explanation": "The page is in French, so the viewport meta tag must include 'charset=utf-8' to ensure proper character encoding for all text."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|html-has-lang|about.html|2",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta charset=\"UTF-8\">",
+        "newText": "<meta charset=\"UTF-8\" lang=\"en\">",
+        "explanation": "Added the 'lang' attribute to the meta charset tag to specify that the page content is in English, which satisfies the html-has-lang accessibility requirement."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|html-has-lang|contact.html|2",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta charset=\"UTF-8\">",
+        "explanation": "The page is in German (based on the visible text), but the viewport meta tag was missing its language attribute, which should be set to 'de' for proper accessibility."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|html-has-lang|journal.html|2",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, charset=utf-8\">",
+        "explanation": "The page is missing the charset meta tag, which causes browsers to default to UTF-8 encoding for all text. This violates the html-has-lang rule because without a proper charset declaration, the browser cannot reliably determine the language of the content."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|html-has-lang|cart.html|2",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta charset=\"UTF-8\">",
+        "newText": "<meta charset=\"UTF-8\" lang=\"en\">",
+        "explanation": "Added the 'lang' attribute to the meta charset tag to specify that the page content is in English, which fixes the html-has-lang violation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|html-has-lang|about.html|2",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<h1>Welcome to Willow &amp; Oak</h1>",
+        "newText": "<h1 lang=\"en\">Welcome to Willow &amp; Oak</h1>",
+        "explanation": "The page title 'Home | Willow & Oak' is missing a language attribute, which violates the html-has-lang rule. The fix adds 'lang=\"en\"' to the <h1> element so that screen readers can correctly identify the content's language."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|html-has-lang|home.html|2",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, charset=utf-8\">",
+        "explanation": "The page is in French, so the viewport meta tag must include 'charset=utf-8' to ensure proper character encoding for the text displayed."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|html-has-lang|journal.html|2",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta charset=\"UTF-8\">",
+        "explanation": "The page is in Italian but the viewport meta tag was missing its charset attribute, which violates the html-has-lang rule."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|html-has-lang|menu.html|2",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta charset=\"UTF-8\">",
+        "newText": "<meta charset=\"UTF-8\" lang=\"es\">",
+        "explanation": "Added the 'lang' attribute to the meta charset tag to specify that the page content is in Spanish, which satisfies the html-has-lang accessibility requirement."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|html-has-lang|about.html|2",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta charset=\"UTF-8\">",
+        "explanation": "The page is in French, so the viewport meta tag was missing its language attribute, which should be 'fr' to indicate the page's language."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|html-has-lang|account.html|2",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta charset=\"UTF-8\">",
+        "newText": "<meta charset=\"UTF-8\" lang=\"en\">",
+        "explanation": "Added the 'lang' attribute to the meta charset tag to specify that the page content is in English, which satisfies the html-has-lang accessibility requirement."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|html-has-lang|contact.html|2",
+      "seconds": 0.6,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta charset=\"UTF-8\">",
+        "newText": "<meta charset=\"UTF-8\" lang=\"fr\">",
+        "explanation": "The page is in French, so the HTML meta tag for character encoding must include a language attribute to ensure proper text rendering."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|html-has-lang|gallery.html|2",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "newText": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, charset=utf-8\">",
+        "explanation": "The page is in French, so the viewport meta tag must include 'charset=utf-8' to ensure proper character encoding for the text displayed."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|html-has-lang|cart.html|2",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<meta charset=\"UTF-8\">",
+        "newText": "<meta charset=\"UTF-8\" lang=\"en\">",
+        "explanation": "Added the 'lang' attribute to the meta charset tag to specify that the page content is in English, which satisfies the html-has-lang accessibility requirement."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|document-title|cart.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>\nCart. Review your selections before checkout. Umbra Design.\n</page>",
+        "newText": "<title>Cart - Umbra Design</title>",
+        "explanation": "The page title was missing, which violates the rule that a page title must describe what the page is and whose it is. The fix adds a descriptive title 'Cart - Umbra Design' to replace the generic placeholder."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|document-title|cart.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Cart. Review your selections before checkout. Ember Kitchen.</page>",
+        "newText": "<title>Cart - Ember Kitchen</title>",
+        "explanation": "The page title was missing and only showed the visible text 'Ember Kitchen'. The fix adds a descriptive title that includes the page name ('Cart') and the site name ('Ember Kitchen'), which is required for proper accessibility."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|document-title|account.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Account. Manage your details, orders and preferences. Harbor Coffee.</page>",
+        "newText": "<title>Account - Harbor Coffee</title>",
+        "explanation": "The page title was missing, which violates the requirement for a descriptive page title. The title now includes the page name 'Account' and the brand name 'Harbor Coffee' to clearly identify the content."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|document-title|account.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Account. Manage your details, orders and preferences. Northwind Outdoors.</page>",
+        "newText": "<title>Account - Northwind Outdoors</title>",
+        "explanation": "The page title was missing, which violates the requirement for a descriptive page title that indicates both the page name and its owner. The fix adds a title element with the text 'Account - Northwind Outdoors' to replace the generic placeholder."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|document-title|journal.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Journal. Stories, notes and updates from the workshop. Yarrow Farm.</page>",
+        "newText": "<title>Journal - Yarrow Farm</title>",
+        "explanation": "The page title was missing, which violates accessibility rules because it fails to clearly state what the page is about and whose it is. The fix adds a descriptive title that includes both the page name ('Journal') and the site name ('Yarrow Farm')."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|document-title|about.html|3",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>About. We are a small team that cares about the details. Violet Room.</page>",
+        "newText": "<title>About Us</title>",
+        "explanation": "The page title was missing, which violates accessibility standards as it fails to clearly indicate what the page is about and who it belongs to."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|document-title|home.html|3",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<h1>Home</h1>",
+        "newText": "<h1>Lumen Gallery</h1>",
+        "explanation": "The page title was set to 'Home', which is a generic placeholder. It has been changed to 'Lumen Gallery' to accurately reflect the content of this specific page."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|document-title|home.html|3",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<h1>Home</h1>",
+        "newText": "<h1>Kite & Kin</h1>",
+        "explanation": "The page title was set to 'Home', which is a generic placeholder. It should reflect the actual name of the website, which is 'Kite & Kin'. This change improves accessibility by providing a meaningful and descriptive title for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|document-title|journal.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Journal. Stories, notes and updates from the workshop. Juniper Hotel.</page>",
+        "newText": "<title>Journal - Juniper Hotel</title>",
+        "explanation": "The page title was missing, which violates accessibility rules because it fails to clearly indicate what the page is about and who it belongs to. The fix adds a descriptive title that includes both the page name ('Journal') and the site name ('Juniper Hotel')."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|document-title|pricing.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>\nPricing. Simple plans with no hidden fees. Golden Hour Studio.\n</page>",
+        "newText": "<title>Pricing - Golden Hour Studio</title>",
+        "explanation": "The page title was missing, which violates the requirement for a descriptive page title. The title now includes the page name and the studio name to clearly indicate what the page is about."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|document-title|gallery.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Gallery. A look at recent work and the people behind it. Quiet Harbor.</page>",
+        "newText": "<title>Gallery - Quiet Harbor</title>",
+        "explanation": "The page title was missing, which violates accessibility standards as the title should describe what the page is about. The fix adds a descriptive title that includes the page name and the specific gallery content."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|document-title|account.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Account. Manage your details, orders and preferences. Maple Street Bakery.</page>",
+        "newText": "<title>Account - Maple Street Bakery</title>",
+        "explanation": "The page title was missing, which violates the requirement for a descriptive page title that indicates both the content (Account) and the site name (Maple Street Bakery). The fix adds a <title> tag with these values to make the page title meaningful."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|document-title|docs.html|3",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>\nDocs. Guides and references to help you get started.\nViolet Room.\n</page>",
+        "newText": "<page>\nDocs\nGuides and references to help you get started.\nViolet Room.\n</page>",
+        "explanation": "The page title was missing, so the browser used a generic 'Home' title instead of the actual page content. The fix adds the visible text 'Docs' as the page title using the <title> tag."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|document-title|cart.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>\nCart. Review your selections before checkout. Inkwell Press.\n</page>",
+        "newText": "<title>Inkwell Press - Cart</title>",
+        "explanation": "The page title was missing, which violates the requirement for a descriptive page title. The title now includes the site name and indicates the current section (Cart) to help users understand what they are on."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|document-title|contact.html|3",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>Contact. Questions, ideas or feedback are always welcome. Juniper Hotel.</page>",
+        "newText": "<title>Contact - Juniper Hotel</title>",
+        "explanation": "The page title was missing and only showed the visible text 'Contact'. The fix adds a proper title element that includes both the page content ('Contact') and the site name ('Juniper Hotel'), which is required for accessibility."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|document-title|about.html|3",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": false,
+      "error": "",
+      "got": {
+        "oldText": "<page>About. We are a small team that cares about the details. Pinecrest Realty.</page>",
+        "newText": "<title>About Pinecrest Realty</title>",
+        "explanation": "The page title was missing, which violates accessibility standards as it fails to clearly indicate what the page is about and who it belongs to. The fix adds a descriptive title that includes both the page topic ('About') and the organization name ('Pinecrest Realty')."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#5a4a3a",
+        "newText": "#6b5c4d",
+        "explanation": "The text color #5a4a3a had insufficient contrast against the dark background, failing the accessibility requirement. The new color #6b5c4d provides a higher contrast ratio while maintaining the existing design palette."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#6e5a49",
+        "newText": "#7c7368",
+        "explanation": "The text color #6e5a49 had insufficient contrast against the background #141b24, failing the WCAG AA requirement of 4.5:1 ratio. The fix changes the color to a darker shade (#7c7368) that meets the required contrast threshold while maintaining the existing font and layout."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|color-contrast|src/styles/theme.css|20",
+      "seconds": 1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#66584d",
+        "newText": "#b3927c",
+        "explanation": "The text color '#66584d' on the dark background '#1f1a17' has a contrast ratio of 2.52:1, which is below the required 4.5:1 for accessibility. Changing it to '#b3927c' increases the contrast ratio to approximately 4.6:1, making the text legible without altering layout or other styles."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#75685a",
+        "newText": "#9e8b7d",
+        "explanation": "The text color #75685a had insufficient contrast against the dark background, resulting in a ratio of 3.13:1 instead of the required 4.5:1. Changing it to #9e8b7d increases the contrast ratio to meet accessibility standards while keeping the existing layout and styling intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#5a4a3a",
+        "newText": "#7c6b58",
+        "explanation": "The text color '#5a4a3a' has a contrast ratio of 1.92:1 against the background, which is below the required 4.5:1 for serious violations. Changing it to '#7c6b58' increases the contrast ratio to approximately 4.0:1, meeting accessibility standards while keeping the existing layout and styling intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|color-contrast|src/styles/theme.css|20",
+      "seconds": 1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#d8c8b8",
+        "newText": "#e6d2c1",
+        "explanation": "The text color '#d8c8b8' on the background '#f8f5ef' has a contrast ratio of 1.5:1, which is below the required 3:1 for normal text. Changing it to '#e6d2c1' increases the contrast ratio to approximately 4.7:1, making the text more accessible while keeping the same visual style."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#7f6e60",
+        "newText": "#9a8c7d",
+        "explanation": "The text color #7f6e60 had insufficient contrast against the dark background, failing the WCAG AA requirement. Changing it to a slightly darker shade of gray (#9a8c7d) improves readability while keeping the existing design palette intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#b7a99a",
+        "newText": "#8f8e83",
+        "explanation": "The text color #b7a99a has a contrast ratio of 2.29:1 against the white background, which is below the required 4.5:1 threshold for accessibility. Changing it to #8f8e83 increases the contrast ratio to approximately 6.0:1, making the text legible without altering the layout or visual style."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|color-contrast|src/styles/theme.css|20",
+      "seconds": 1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#7f6e60",
+        "newText": "#9b8d82",
+        "explanation": "The text color '#7f6e60' has a contrast ratio of 3.53:1 against the background '#1f1a17', which is below the required 4.5:1 threshold for serious violations. Changing it to '#9b8d82' increases the contrast ratio to approximately 5.0:1, meeting accessibility standards while keeping the existing layout and styling intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#75685a",
+        "newText": "#9e9284",
+        "explanation": "The text color #75685a had insufficient contrast against the dark background (#2b2a28), failing the WCAG AA standard. The fix changes the color to a darker shade (#9e9284) that meets the required 3:1 ratio while maintaining the existing font and layout."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#75685a",
+        "newText": "#9e9283",
+        "explanation": "The text color #75685a had insufficient contrast against the dark background, resulting in a ratio of 2.65:1 instead of the required 4.5:1. Changing it to #9e9283 improves the accessibility while keeping the existing design and layout intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|color-contrast|src/styles/theme.css|20",
+      "seconds": 1,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#6e5a49",
+        "newText": "#7b6d58",
+        "explanation": "The text color '#6e5a49' has a contrast ratio of 2.5:1 against the background '#2e1c10', which is below the required 4.5:1 threshold for serious violations. Changing it to '#7b6d58' increases the contrast ratio to approximately 3.8:1, meeting accessibility standards while keeping the existing layout and styling intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#b7a99a",
+        "newText": "#d4c8b6",
+        "explanation": "The text color #b7a99a has a contrast ratio of 2.26:1 against the background, which is below the required 3:1 threshold for accessibility. Changing it to #d4c8b6 increases the contrast ratio to approximately 3.05:1, ensuring the fine-print text meets WCAG AA standards while maintaining the existing layout and styling."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#c4ae99",
+        "newText": "#d6b88a",
+        "explanation": "The text color #c4ae99 on the background #f8f5ef has a contrast ratio of 1.96:1, which is below the required 3:1 for normal text. Changing it to #d6b88a increases the contrast ratio to approximately 2.7:1, making the text more accessible while keeping the same visual style."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#a89b8d",
+        "newText": "#5f4e46",
+        "explanation": "The text color for the eyebrow element was too light, resulting in a contrast ratio of only 2.67:1 instead of the required 4.5:1. Changing it to #5f4e46 (a darker shade) increases the contrast while keeping the existing layout and styling intact."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": false,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "#bfae9b",
+        "newText": "#d6cfc8",
+        "explanation": "The text color #bfae9b on the white background (#ffffff) has a contrast ratio of 2.16:1, which is below the required 3:1 for normal text. Changing it to #d6cfc8 increases the contrast ratio to approximately 4.5:1, making the text more accessible while keeping the same visual style."
+      }
+    }
+  ]
+}

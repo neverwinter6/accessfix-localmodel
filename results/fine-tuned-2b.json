@@ -1,0 +1,1900 @@
+{
+  "model": "accessfix-qwen3.5-2b",
+  "examples": 135,
+  "oldTextMatches": 133,
+  "newTextMatches": 131,
+  "changesTarget": 135,
+  "noErrors": 135,
+  "results": [
+    {
+      "id": "library-index|button-name|index.html|17",
+      "seconds": 3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "          Dune\n          <button class=\"reserve\"><span aria-hidden=\"true\">+</span></button>",
+        "newText": "          Dune\n          <button class=\"reserve\" aria-label=\"Reserve Dune\"><span aria-hidden=\"true\">+</span></button>",
+        "explanation": "Screen reader users now hear that this button reserves Dune."
+      }
+    },
+    {
+      "id": "library-index|button-name|index.html|21",
+      "seconds": 0.4,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "          Dune\n          <button class=\"reserve\"><span aria-hidden=\"true\">+</span></button>",
+        "newText": "          Dune\n          <button class=\"reserve\" aria-label=\"Reserve Dune\"><span aria-hidden=\"true\">+</span></button>",
+        "explanation": "Screen reader users now hear that this button reserves Dune."
+      }
+    },
+    {
+      "id": "library-index|label|index.html|25",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input type=\"text\" class=\"field\">",
+        "newText": "<input type=\"text\" class=\"field\" aria-label=\"Search the catalogue\">",
+        "explanation": "People using a screen reader now hear what the search field is for."
+      }
+    },
+    {
+      "id": "library-contact|document-title|contact.html|3",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<head>",
+        "newText": "<head>\n    <title>Write to the library</title>\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "library-contact|html-has-lang|contact.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"en\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "library-contact|label|contact.html|10",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<textarea\n        class=\"field\"\n        rows=\"4\"></textarea>",
+        "newText": "<textarea\n        class=\"field\"\n        rows=\"4\"\n        aria-label=\"Your message\"></textarea>",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "library-contact|link-name|contact.html|15",
+      "seconds": 0.7,
+      "oldMatches": false,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a href=\"https://example.com/map\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"8\"/></svg></a>",
+        "newText": "<a href=\"https://example.com/map\" aria-label=\"Map\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"8\"/></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|image-alt|src/components/Hero.tsx|6",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-green-plant-on-a-bright-windowsill-1.jpg\" width={800} height={420} />",
+        "newText": "<img src=\"/images/a-green-plant-on-a-bright-windowsill-1.jpg\" width={800} height={420} alt=\"A green plant on a bright windowsill\" />",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|image-alt|contact.html|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-city-street-after-rain-2.jpg\" width=\"960\" height=\"600\" class=\"feature-image\">",
+        "newText": "<img src=\"/images/a-city-street-after-rain-2.jpg\" width=\"960\" height=\"600\" alt=\"A city street after rain\" class=\"feature-image\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|image-alt|src/components/ProductCard.tsx|4",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src={product.image} width={900} height={900} />",
+        "newText": "<img src={product.image} width={900} height={900} alt={`${product.name} coffee beans`} />",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|image-alt|menu.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-group-of-friends-at-a-picnic-table-4.jpg\" width=\"800\" height=\"420\" class=\"feature-image\">",
+        "newText": "<img src=\"/images/a-group-of-friends-at-a-picnic-table-4.jpg\" width=\"800\" height=\"420\" alt=\"A group of friends at a picnic table\" class=\"feature-image\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|image-alt|src/components/Hero.tsx|6",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-train-crossing-a-stone-bridge-5.jpg\" width={960} height={800} />",
+        "newText": "<img src=\"/images/a-train-crossing-a-stone-bridge-5.jpg\" width={960} height={800} alt=\"A train crossing a stone bridge\" />",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|image-alt|gallery.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-stack-of-books-beside-a-reading-lamp-6.jpg\" width=\"1200\" height=\"600\" class=\"team-photo\">",
+        "newText": "<img src=\"/images/a-stack-of-books-beside-a-reading-lamp-6.jpg\" width=\"1200\" height=\"600\" alt=\"A stack of books beside a reading lamp\" class=\"team-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|image-alt|gallery.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-green-plant-on-a-bright-windowsill-8.jpg\" width=\"640\" height=\"420\" class=\"hero-photo\">",
+        "newText": "<img src=\"/images/a-green-plant-on-a-bright-windowsill-8.jpg\" width=\"640\" height=\"420\" alt=\"A green plant on a bright windowsill\" class=\"hero-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|image-alt|src/components/Hero.tsx|6",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-stack-of-books-beside-a-reading-lamp-9.jpg\" width={1200} height={600} />",
+        "newText": "<img src=\"/images/a-stack-of-books-beside-a-reading-lamp-9.jpg\" width={1200} height={600} alt=\"A stack of books beside a reading lamp\" />",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|image-alt|home.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-barista-pouring-a-latte-10.jpg\" width=\"800\" height=\"800\" class=\"product-photo\">",
+        "newText": "<img src=\"/images/a-barista-pouring-a-latte-10.jpg\" width=\"800\" height=\"800\" alt=\"A barista pouring a latte\" class=\"product-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|image-alt|account.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-boat-on-a-calm-lake-at-dawn-12.jpg\" width=\"1200\" height=\"480\" class=\"gallery-photo\">",
+        "newText": "<img src=\"/images/a-boat-on-a-calm-lake-at-dawn-12.jpg\" width=\"1200\" height=\"480\" alt=\"A boat on a calm lake at dawn\" class=\"gallery-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|image-alt|src/components/Hero.tsx|6",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-barista-pouring-a-latte-13.jpg\" width={640} height={420} />",
+        "newText": "<img src=\"/images/a-barista-pouring-a-latte-13.jpg\" width={640} height={420} alt=\"A barista pouring a latte\" />",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|image-alt|about.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-bowl-of-fresh-fruit-on-a-linen-cloth-14.jpg\" width=\"1200\" height=\"800\" class=\"product-photo\">",
+        "newText": "<img src=\"/images/a-bowl-of-fresh-fruit-on-a-linen-cloth-14.jpg\" width=\"1200\" height=\"800\" alt=\"A bowl of fresh fruit on a linen cloth\" class=\"product-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|image-alt|pricing.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-train-crossing-a-stone-bridge-16.jpg\" width=\"640\" height=\"800\" class=\"hero-photo\">",
+        "newText": "<img src=\"/images/a-train-crossing-a-stone-bridge-16.jpg\" width=\"640\" height=\"800\" alt=\"A train crossing a stone bridge\" class=\"hero-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0017|image-alt|src/components/Hero.tsx|6",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-train-crossing-a-stone-bridge-17.jpg\" width={960} height={420} />",
+        "newText": "<img src=\"/images/a-train-crossing-a-stone-bridge-17.jpg\" width={960} height={420} alt=\"A train crossing a stone bridge\" />",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0018|image-alt|about.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-barista-pouring-a-latte-18.jpg\" width=\"1200\" height=\"800\" class=\"team-photo\">",
+        "newText": "<img src=\"/images/a-barista-pouring-a-latte-18.jpg\" width=\"1200\" height=\"800\" alt=\"A barista pouring a latte\" class=\"team-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0020|image-alt|journal.html|12",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<img src=\"/images/a-loaf-of-bread-cooling-on-a-rack-20.jpg\" width=\"960\" height=\"800\" class=\"team-photo\">",
+        "newText": "<img src=\"/images/a-loaf-of-bread-cooling-on-a-rack-20.jpg\" width=\"960\" height=\"800\" alt=\"A loaf of bread cooling on a rack\" class=\"team-photo\">",
+        "explanation": "Added an alt attribute describing the image for screen readers."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|button-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"account-button\"><AccountIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"account-button\" aria-label=\"Account settings\"><AccountIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|button-name|menu.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"save-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"save-button\" aria-label=\"Save to favourites\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|button-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"save-button\"><HeartIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"save-button\" aria-label=\"Save to favourites\"><HeartIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|button-name|docs.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"search-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"search-button\" aria-label=\"Search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Gave the unnamed button an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|button-name|src/components/Header.tsx|12",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"account-button\"><AccountIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"account-button\" aria-label=\"Account settings\"><AccountIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|button-name|cart.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"search-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"search-button\" aria-label=\"Search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Gave the unnamed button an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|button-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"search-button\"><SearchIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"search-button\" aria-label=\"Search\"><SearchIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|button-name|docs.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"save-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"save-button\" aria-label=\"Save to favourites\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Gave the unnamed button an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|button-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"search-button\"><SearchIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"search-button\" aria-label=\"Search\"><SearchIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|button-name|gallery.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"play-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"play-button\" aria-label=\"Play video\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Gave the unnamed button an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|button-name|src/components/Header.tsx|12",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"search-button\"><SearchIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"search-button\" aria-label=\"Search\"><SearchIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|button-name|contact.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"share-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"share-button\" aria-label=\"Share this page\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Gave the unnamed button an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|button-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"share-button\"><ShareIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"share-button\" aria-label=\"Share this page\"><ShareIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|button-name|pricing.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"play-button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"play-button\" aria-label=\"Play video\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|button-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" className=\"menu-toggle\"><MenuIcon aria-hidden=\"true\" /></button>",
+        "newText": "<button type=\"button\" className=\"menu-toggle\" aria-label=\"Open menu\"><MenuIcon aria-hidden=\"true\" /></button>",
+        "explanation": "Added an aria-label to the icon-only button so screen readers can announce its purpose."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|button-name|cart.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<button type=\"button\" class=\"menu-toggle\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "newText": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Open menu\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg></button>",
+        "explanation": "Gave the unnamed button an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"contact-phone\" name=\"phone\" type=\"tel\" placeholder=\"+1 555 0100\" />",
+        "newText": "<input id=\"contact-phone\" name=\"phone\" type=\"tel\" aria-label=\"Phone number\" placeholder=\"+1 555 0100\" />",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|label|docs.html|13",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"contact-phone\" name=\"phone\" type=\"tel\" placeholder=\"+1 555 0100\">",
+        "newText": "<input id=\"contact-phone\" name=\"phone\" type=\"tel\" aria-label=\"Phone number\" placeholder=\"+1 555 0100\">",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"promo-code\" name=\"promo\" type=\"text\" placeholder=\"Enter code\" />",
+        "newText": "<input id=\"promo-code\" name=\"promo\" type=\"text\" aria-label=\"Promo code\" placeholder=\"Enter code\" />",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|label|docs.html|13",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"contact-name\" name=\"name\" type=\"text\" placeholder=\"Your name\">",
+        "newText": "<input id=\"contact-name\" name=\"name\" type=\"text\" aria-label=\"Full name\" placeholder=\"Your name\">",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"contact-name\" name=\"name\" type=\"text\" placeholder=\"Your name\" />",
+        "newText": "<input id=\"contact-name\" name=\"name\" type=\"text\" aria-label=\"Full name\" placeholder=\"Your name\" />",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|label|home.html|13",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"message\" name=\"message\" type=\"text\" placeholder=\"How can we help?\">",
+        "newText": "<input id=\"message\" name=\"message\" type=\"text\" aria-label=\"Your message\" placeholder=\"How can we help?\">",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|label|contact.html|13",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<textarea id=\"account-password\" name=\"password\" placeholder=\"Password\"></textarea>",
+        "newText": "<textarea id=\"account-password\" name=\"password\" aria-label=\"Password\" placeholder=\"Password\"></textarea>",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|label|docs.html|13",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"message\" name=\"message\" type=\"text\" placeholder=\"How can we help?\">",
+        "newText": "<input id=\"message\" name=\"message\" type=\"text\" aria-label=\"Your message\" placeholder=\"How can we help?\">",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"account-password\" name=\"password\" type=\"password\" placeholder=\"Password\" />",
+        "newText": "<input id=\"account-password\" name=\"password\" type=\"password\" aria-label=\"Password\" placeholder=\"Password\" />",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|label|docs.html|13",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"newsletter-email\" name=\"email\" type=\"email\" placeholder=\"you@example.com\">",
+        "newText": "<input id=\"newsletter-email\" name=\"email\" type=\"email\" aria-label=\"Email address\" placeholder=\"you@example.com\">",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"message\" name=\"message\" type=\"text\" placeholder=\"How can we help?\" />",
+        "newText": "<input id=\"message\" name=\"message\" type=\"text\" aria-label=\"Your message\" placeholder=\"How can we help?\" />",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|label|home.html|13",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"search\" name=\"search\" type=\"search\" placeholder=\"Search\">",
+        "newText": "<input id=\"search\" name=\"search\" type=\"search\" aria-label=\"Search products\" placeholder=\"Search\">",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"newsletter-email\" name=\"email\" type=\"email\" placeholder=\"you@example.com\" />",
+        "newText": "<input id=\"newsletter-email\" name=\"email\" type=\"email\" aria-label=\"Email address\" placeholder=\"you@example.com\" />",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|label|home.html|13",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<textarea id=\"contact-phone\" name=\"phone\" placeholder=\"+1 555 0100\"></textarea>",
+        "newText": "<textarea id=\"contact-phone\" name=\"phone\" aria-label=\"Phone number\" placeholder=\"+1 555 0100\"></textarea>",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|label|src/components/Newsletter.tsx|6",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"contact-name\" name=\"name\" type=\"text\" placeholder=\"Your name\" />",
+        "newText": "<input id=\"contact-name\" name=\"name\" type=\"text\" aria-label=\"Full name\" placeholder=\"Your name\" />",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|label|docs.html|13",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<input id=\"promo-code\" name=\"promo\" type=\"text\" placeholder=\"Enter code\">",
+        "newText": "<input id=\"promo-code\" name=\"promo\" type=\"text\" aria-label=\"Promo code\" placeholder=\"Enter code\">",
+        "explanation": "Added an accessible name to the form field with aria-label because it had no visible label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"category\" name=\"category\" defaultValue=\"all\"><option value=\"all\">All</option><option value=\"books\">Books</option><option value=\"music\">Music</option><option value=\"studio\">Studio</option></select>",
+        "newText": "<select id=\"category\" name=\"category\" aria-label=\"Category\" defaultValue=\"all\"><option value=\"all\">All</option><option value=\"books\">Books</option><option value=\"music\">Music</option><option value=\"studio\">Studio</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|select-name|home.html|13",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"country\" name=\"country\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "newText": "<select id=\"country\" name=\"country\" aria-label=\"Country\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\" defaultValue=\"en\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Language\" defaultValue=\"en\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|select-name|account.html|13",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"country\" name=\"country\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "newText": "<select id=\"country\" name=\"country\" aria-label=\"Country\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\" defaultValue=\"en\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Language\" defaultValue=\"en\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|select-name|menu.html|13",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"country\" name=\"country\" defaultValue=\"us\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "newText": "<select id=\"country\" name=\"country\" aria-label=\"Country\" defaultValue=\"us\"><option value=\"us\">United States</option><option value=\"ca\">Canada</option><option value=\"uk\">United Kingdom</option><option value=\"it\">Italy</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|select-name|account.html|13",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"sort\" name=\"sort\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "newText": "<select id=\"sort\" name=\"sort\" aria-label=\"Sort by\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"delivery\" name=\"delivery\" defaultValue=\"standard\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "newText": "<select id=\"delivery\" name=\"delivery\" aria-label=\"Delivery method\" defaultValue=\"standard\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|select-name|account.html|13",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"sort\" name=\"sort\" defaultValue=\"popular\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "newText": "<select id=\"sort\" name=\"sort\" aria-label=\"Sort by\" defaultValue=\"popular\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|select-name|account.html|13",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"sort\" name=\"sort\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "newText": "<select id=\"sort\" name=\"sort\" aria-label=\"Sort by\"><option value=\"popular\">Most popular</option><option value=\"new\">Newest</option><option value=\"price\">Price: low to high</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"delivery\" name=\"delivery\" defaultValue=\"standard\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "newText": "<select id=\"delivery\" name=\"delivery\" aria-label=\"Delivery method\" defaultValue=\"standard\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|select-name|account.html|13",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"delivery\" name=\"delivery\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "newText": "<select id=\"delivery\" name=\"delivery\" aria-label=\"Delivery method\"><option value=\"standard\">Standard</option><option value=\"express\">Express</option><option value=\"pickup\">Pickup</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|select-name|src/components/Newsletter.tsx|6",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"frequency\" name=\"frequency\" defaultValue=\"daily\"><option value=\"daily\">Daily</option><option value=\"weekly\">Weekly</option><option value=\"monthly\">Monthly</option></select>",
+        "newText": "<select id=\"frequency\" name=\"frequency\" aria-label=\"Delivery frequency\" defaultValue=\"daily\"><option value=\"daily\">Daily</option><option value=\"weekly\">Weekly</option><option value=\"monthly\">Monthly</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|select-name|contact.html|13",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<select id=\"language\" name=\"language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "newText": "<select id=\"language\" name=\"language\" aria-label=\"Language\"><option value=\"en\">English</option><option value=\"it\">Italiano</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>",
+        "explanation": "Added an aria-label to the dropdown so screen readers can announce what it selects."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|link-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"top-link\" href=\"#main\"><ArrowUpIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"top-link\" href=\"#main\" aria-label=\"Back to top\"><ArrowUpIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|link-name|journal.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/cart\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/cart\" aria-label=\"Shopping cart\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|link-name|src/components/Header.tsx|12",
+      "seconds": 0.4,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"icon-link\" href=\"/search\"><SearchIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"icon-link\" href=\"/search\" aria-label=\"Search\"><SearchIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Gave the empty link an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|link-name|pricing.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/account\" aria-label=\"Account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|link-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"share-link\" href=\"https://example.test/share\"><ShareIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"share-link\" href=\"https://example.test/share\" aria-label=\"Share on LinkedIn\"><ShareIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|link-name|home.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/menu\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/menu\" aria-label=\"Open menu\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|link-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"icon-link\" href=\"/cart\"><CartIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"icon-link\" href=\"/cart\" aria-label=\"Shopping cart\"><CartIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|link-name|pricing.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"share-link\" href=\"https://example.test/share\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"share-link\" href=\"https://example.test/share\" aria-label=\"Share on LinkedIn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|link-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"share-link\" href=\"https://example.test/share\"><ShareIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"share-link\" href=\"https://example.test/share\" aria-label=\"Share on LinkedIn\"><ShareIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|link-name|about.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"top-link\" href=\"#main\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"top-link\" href=\"#main\" aria-label=\"Back to top\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|link-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"icon-link\" href=\"/menu\"><MenuIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"icon-link\" href=\"/menu\" aria-label=\"Open menu\"><MenuIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|link-name|menu.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/account\" aria-label=\"Account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|link-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"top-link\" href=\"#main\"><ArrowUpIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"top-link\" href=\"#main\" aria-label=\"Back to top\"><ArrowUpIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|link-name|about.html|16",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"icon-link\" href=\"/account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"icon-link\" href=\"/account\" aria-label=\"Account\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Gave the empty link an accessible name through aria-label."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|link-name|src/components/Header.tsx|12",
+      "seconds": 0.5,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a className=\"icon-link\" href=\"/menu\"><MenuIcon aria-hidden=\"true\" /></a>",
+        "newText": "<a className=\"icon-link\" href=\"/menu\" aria-label=\"Open menu\"><MenuIcon aria-hidden=\"true\" /></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|link-name|home.html|16",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<a class=\"share-link\" href=\"https://example.test/share\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "newText": "<a class=\"share-link\" href=\"https://example.test/share\" aria-label=\"Share on LinkedIn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"></path></svg></a>",
+        "explanation": "Added an aria-label to the icon-only link so screen readers can announce its destination."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|html-has-lang|menu.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"en\">",
+        "explanation": "Declared the page language on the html element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|html-has-lang|gallery.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"it\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|html-has-lang|docs.html|2",
+      "seconds": 0.2,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"fr\">",
+        "explanation": "Declared the page language on the html element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|html-has-lang|about.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"en\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|html-has-lang|contact.html|2",
+      "seconds": 0.2,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"de\">",
+        "explanation": "Declared the page language on the html element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|html-has-lang|journal.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"de\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|html-has-lang|cart.html|2",
+      "seconds": 0.2,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"es\">",
+        "explanation": "Declared the page language on the html element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|html-has-lang|about.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"en\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|html-has-lang|home.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"fr\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|html-has-lang|journal.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"it\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|html-has-lang|menu.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"es\">",
+        "explanation": "Declared the page language on the html element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|html-has-lang|about.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"fr\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|html-has-lang|account.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"en\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|html-has-lang|contact.html|2",
+      "seconds": 0.2,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"fr\">",
+        "explanation": "Declared the page language on the html element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|html-has-lang|gallery.html|2",
+      "seconds": 0.3,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"fr\">",
+        "explanation": "Added the page language to the html element so screen readers use the correct pronunciation."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|html-has-lang|cart.html|2",
+      "seconds": 0.2,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "<html>",
+        "newText": "<html lang=\"de\">",
+        "explanation": "Declared the page language on the html element."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|document-title|cart.html|3",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Cart | Umbra Design</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|document-title|cart.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Cart | Ember Kitchen</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|document-title|account.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Account | Harbor Coffee</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|document-title|account.html|3",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Account | Northwind Outdoors</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|document-title|journal.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Journal | Yarrow Farm</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|document-title|about.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>About | Violet Room</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|document-title|home.html|3",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Design that works for everyone | Lumen Gallery</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|document-title|home.html|3",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": false,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Design that works for everyone | Kite &amp; Kin</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|document-title|journal.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Journal | Juniper Hotel</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|document-title|pricing.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Pricing | Golden Hour Studio</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|document-title|gallery.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Gallery | Quiet Harbor</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|document-title|account.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Account | Maple Street Bakery</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|document-title|docs.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Docs | Violet Room</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|document-title|cart.html|3",
+      "seconds": 0.7,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Cart | Inkwell Press</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|document-title|contact.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>Contact | Juniper Hotel</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|document-title|about.html|3",
+      "seconds": 0.6,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": "  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "newText": "  <head>\n    <title>About | Pinecrest Realty</title>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  </head>",
+        "explanation": "Added a descriptive title to the page so users and screen readers can identify it."
+      }
+    },
+    {
+      "id": "synthetic-eval-0001|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".subtitle {\n  margin: 0 0 12px;\n  color: #5a4a3a;\n  font-size: 1.75rem;\n  font-weight: 700;\n}",
+        "newText": ".subtitle {\n  margin: 0 0 12px;\n  color: #cdbba6;\n  font-size: 1.75rem;\n  font-weight: 700;\n}",
+        "explanation": "Changed the text color from #5a4a3a to #cdbba6 to reach the required 3:1 contrast ratio on the #22201d background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0002|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".kicker {\n  margin: 0 0 12px;\n  color: #6e5a49;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "newText": ".kicker {\n  margin: 0 0 12px;\n  color: #e6d5c3;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "explanation": "Changed the text color from #6e5a49 to #e6d5c3 to reach the required 4.5:1 contrast ratio on the #141b24 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0003|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".hint {\n  margin: 0 0 12px;\n  color: #66584d;\n  font-size: 0.9rem;\n  font-weight: 400;\n  background: #1f1a17;\n}",
+        "newText": ".hint {\n  margin: 0 0 12px;\n  color: #f7ede2;\n  font-size: 0.9rem;\n  font-weight: 400;\n  background: #1f1a17;\n}",
+        "explanation": "Changed the text color from #66584d to #f7ede2 to reach the required 4.5:1 contrast ratio on the #1f1a17 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0004|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".meta {\n  margin: 0 0 12px;\n  color: #75685a;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "newText": ".meta {\n  margin: 0 0 12px;\n  color: #f7ede2;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "explanation": "Changed the text color from #75685a to #f7ede2 to reach the required 4.5:1 contrast ratio on the #241b15 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0005|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".tag {\n  margin: 0 0 12px;\n  color: var(--muted);\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "newText": ".tag {\n  margin: 0 0 12px;\n  color: var(--ink);\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "explanation": "Changed the text color from #5a4a3a to #f0e2d0 to reach the required 4.5:1 contrast ratio on the #22201d background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0006|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".subtitle {\n  margin: 0 0 12px;\n  color: #d8c8b8;\n  font-size: 1.5rem;\n  font-weight: 400;\n  background: #f8f5ef;\n}",
+        "newText": ".subtitle {\n  margin: 0 0 12px;\n  color: #3f2f26;\n  font-size: 1.5rem;\n  font-weight: 400;\n  background: #f8f5ef;\n}",
+        "explanation": "Changed the text color from #d8c8b8 to #3f2f26 to reach the required 3:1 contrast ratio on the #f8f5ef background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0007|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".fine-print {\n  margin: 0 0 12px;\n  color: #7f6e60;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "newText": ".fine-print {\n  margin: 0 0 12px;\n  color: #f0e2d0;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "explanation": "Changed the text color from #7f6e60 to #f0e2d0 to reach the required 4.5:1 contrast ratio on the #1f1a17 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0008|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".subtitle {\n  margin: 0 0 12px;\n  color: #b7a99a;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "newText": ".subtitle {\n  margin: 0 0 12px;\n  color: #394a3c;\n  font-size: 1.125rem;\n  font-weight: 400;\n}",
+        "explanation": "Changed the text color from #b7a99a to #394a3c to reach the required 4.5:1 contrast ratio on the #ffffff background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0009|color-contrast|src/styles/theme.css|20",
+      "seconds": 1,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".byline {\n  margin: 0 0 12px;\n  color: #7f6e60;\n  font-size: 1.125rem;\n  font-weight: 400;\n  background: #1f1a17;\n}",
+        "newText": ".byline {\n  margin: 0 0 12px;\n  color: #e8d9c8;\n  font-size: 1.125rem;\n  font-weight: 400;\n  background: #1f1a17;\n}",
+        "explanation": "Changed the text color from #7f6e60 to #e8d9c8 to reach the required 4.5:1 contrast ratio on the #1f1a17 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0010|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".hint {\n  margin: 0 0 12px;\n  color: var(--muted);\n  font-size: 1.75rem;\n  font-weight: 700;\n}",
+        "newText": ".hint {\n  margin: 0 0 12px;\n  color: var(--ink);\n  font-size: 1.75rem;\n  font-weight: 700;\n}",
+        "explanation": "Changed the text color from #75685a to #e8d9c8 to reach the required 3:1 contrast ratio on the #2b2a28 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0011|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".tag {\n  margin: 0 0 12px;\n  color: #75685a;\n  font-size: 1rem;\n  font-weight: 400;\n}",
+        "newText": ".tag {\n  margin: 0 0 12px;\n  color: #e6d5c3;\n  font-size: 1rem;\n  font-weight: 400;\n}",
+        "explanation": "Changed the text color from #75685a to #e6d5c3 to reach the required 4.5:1 contrast ratio on the #2b2a28 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0012|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".subtitle {\n  margin: 0 0 12px;\n  color: #6e5a49;\n  font-size: 1rem;\n  font-weight: 400;\n  background: #2e1c10;\n}",
+        "newText": ".subtitle {\n  margin: 0 0 12px;\n  color: #e8d9c8;\n  font-size: 1rem;\n  font-weight: 400;\n  background: #2e1c10;\n}",
+        "explanation": "Changed the text color from #6e5a49 to #e8d9c8 to reach the required 4.5:1 contrast ratio on the #2e1c10 background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0013|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".fine-print {\n  margin: 0 0 12px;\n  color: #b7a99a;\n  font-size: 1.25rem;\n  font-weight: 700;\n}",
+        "newText": ".fine-print {\n  margin: 0 0 12px;\n  color: #3b2f2a;\n  font-size: 1.25rem;\n  font-weight: 700;\n}",
+        "explanation": "Changed the text color from #b7a99a to #3b2f2a to reach the required 3:1 contrast ratio on the #fffdfb background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0014|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".card-note {\n  margin: 0 0 12px;\n  color: #c4ae99;\n  font-size: 1.75rem;\n  font-weight: 700;\n}",
+        "newText": ".card-note {\n  margin: 0 0 12px;\n  color: #394a3c;\n  font-size: 1.75rem;\n  font-weight: 700;\n}",
+        "explanation": "Changed the text color from #c4ae99 to #394a3c to reach the required 3:1 contrast ratio on the #f8f5ef background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0015|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.9,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".eyebrow {\n  margin: 0 0 12px;\n  color: var(--muted);\n  font-size: 1rem;\n  font-weight: 400;\n  background: #fffdfb;\n}",
+        "newText": ".eyebrow {\n  margin: 0 0 12px;\n  color: var(--ink);\n  font-size: 1rem;\n  font-weight: 400;\n  background: #fffdfb;\n}",
+        "explanation": "Changed the text color from #a89b8d to #3f2f26 to reach the required 4.5:1 contrast ratio on the #fffdfb background."
+      }
+    },
+    {
+      "id": "synthetic-eval-0016|color-contrast|src/styles/theme.css|20",
+      "seconds": 0.8,
+      "oldMatches": true,
+      "newMatches": true,
+      "hasChange": true,
+      "applies": true,
+      "error": "",
+      "got": {
+        "oldText": ".card-note {\n  margin: 0 0 12px;\n  color: #bfae9b;\n  font-size: 1.5rem;\n  font-weight: 400;\n}",
+        "newText": ".card-note {\n  margin: 0 0 12px;\n  color: #3f2f26;\n  font-size: 1.5rem;\n  font-weight: 400;\n}",
+        "explanation": "Changed the text color from #bfae9b to #3f2f26 to reach the required 3:1 contrast ratio on the #ffffff background."
+      }
+    }
+  ]
+}

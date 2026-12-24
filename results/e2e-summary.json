@@ -1,0 +1,55 @@
+{
+  "prompt": {
+    "version": "final: plain-HTML literal attributes, nearest-item labels, color-contrast and JSX rules",
+    "note": "Base-2B and base-9B end-to-end rows marked earlierPrompt were measured before this prompt update; base-2B text eval was rerun with the final prompt."
+  },
+  "base-2b": {
+    "textEval": {
+      "examples": 135,
+      "targetChanges": 79,
+      "exactOldText": 52,
+      "exactNewText": 6,
+      "noErrors": 135
+    },
+    "endToEnd": {
+      "prompt": "earlierPrompt",
+      "demo-shop": "0/38",
+      "library-site": "8/9",
+      "contrast-light": "4/11",
+      "contrast-dark": "3/4"
+    }
+  },
+  "fine-tuned-2b": {
+    "textEval": {
+      "examples": 135,
+      "targetChanges": 135,
+      "exactOldText": 133,
+      "exactNewText": 131,
+      "noErrors": 135
+    },
+    "endToEnd": {
+      "prompt": "final",
+      "demo-shop": "38/38",
+      "library-site": "9/9; buttons labelled Reserve Dune and Reserve Emma",
+      "contrast-light": "11/11",
+      "contrast-dark": "4/4"
+    }
+  },
+  "base-9b": {
+    "textEval": {
+      "prompt": "earlierPrompt",
+      "examples": 135,
+      "targetChanges": 135,
+      "exactOldText": 98,
+      "exactNewText": 47,
+      "noErrors": 135
+    },
+    "endToEnd": {
+      "prompt": "earlierPrompt",
+      "demo-shop": "38/38",
+      "library-site": "9/9",
+      "contrast-light": "11/11",
+      "contrast-dark": "4/4"
+    }
+  }
+}
